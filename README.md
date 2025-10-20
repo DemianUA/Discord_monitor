@@ -60,10 +60,7 @@ A Python application that monitors specified Discord channels for new messages, 
 ### Configuration
 
 1. **Environment Variables**:
-   - Copy `.env.example` to `.env`:
-     ```bash
-     cp .env.example .env
-     ```
+   
    - Edit `.env` with your actual tokens and configuration
    - Configure proxy settings if needed
 
