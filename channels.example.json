@@ -1,0 +1,19 @@
+{
+    "channels": [
+        {
+            "id": "987654321098765432",
+            "name": "general",
+            "description": "General discussion channel"
+        },
+        {
+            "id": "876543210987654321",
+            "name": "announcements",
+            "description": "Important announcements and updates"
+        },
+        {
+            "id": "765432109876543210",
+            "name": "support",
+            "description": "Technical support and help"
+        }
+    ]
+}
